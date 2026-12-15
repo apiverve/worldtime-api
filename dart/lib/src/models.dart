@@ -77,7 +77,10 @@ class WorldtimeDataFoundcitiesItem {
   String? iso2;
   String? iso3;
   String? province;
+  String? stateAnsi;
   String? timezone;
+  bool? exactCity;
+  bool? exactProvince;
   String? time;
   String? time24;
   String? time12;
@@ -87,8 +90,8 @@ class WorldtimeDataFoundcitiesItem {
   String? year;
   String? unix;
   bool? dst;
-  dynamic dstStart;
-  dynamic dstEnd;
+  String? dstStart;
+  String? dstEnd;
   String? dstName;
   String? utcOffset;
   String? datetime;
@@ -103,7 +106,10 @@ class WorldtimeDataFoundcitiesItem {
     this.iso2,
     this.iso3,
     this.province,
+    this.stateAnsi,
     this.timezone,
+    this.exactCity,
+    this.exactProvince,
     this.time,
     this.time24,
     this.time12,
@@ -130,7 +136,10 @@ class WorldtimeDataFoundcitiesItem {
       iso2: json['iso2'],
       iso3: json['iso3'],
       province: json['province'],
+      stateAnsi: json['state_ansi'],
       timezone: json['timezone'],
+      exactCity: json['exactCity'],
+      exactProvince: json['exactProvince'],
       time: json['time'],
       time24: json['time24'],
       time12: json['time12'],
