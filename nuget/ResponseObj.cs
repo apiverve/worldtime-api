@@ -59,8 +59,17 @@ namespace APIVerve.API.WorldTime
         [JsonProperty("province")]
         public string Province { get; set; }
 
+        [JsonProperty("state_ansi")]
+        public string StateAnsi { get; set; }
+
         [JsonProperty("timezone")]
         public string Timezone { get; set; }
+
+        [JsonProperty("exactCity")]
+        public bool? ExactCity { get; set; }
+
+        [JsonProperty("exactProvince")]
+        public bool? ExactProvince { get; set; }
 
         [JsonProperty("time")]
         public string Time { get; set; }
@@ -112,9 +121,6 @@ namespace APIVerve.API.WorldTime
 
         [JsonProperty("week_number")]
         public long? WeekNumber { get; set; }
-
-        [JsonProperty("state_ansi")]
-        public string StateAnsi { get; set; }
     }
 
     public partial class Premium
